@@ -22,8 +22,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.2"
-
+          gradle-version: "8.9"
       - name: Extract project
         run: |
           unzip -q STONE_AGE_GITHUB_APK_PROJECT.zip -d extracted
