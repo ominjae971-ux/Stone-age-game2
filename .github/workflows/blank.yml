@@ -27,6 +27,10 @@ jobs:
         run: |
           unzip -q STONE_AGE_GITHUB_APK_PROJECT.zip -d extracted
           test -f extracted/StoneAgeMobile/app/build.gradle
+                - name: Install latest game screen
+        run: |
+          mkdir -p extracted/StoneAgeMobile/app/src/main/assets
+          cp index.html extracted/StoneAgeMobile/app/src/main/assets/index.html
 
       - name: Build APK
         working-directory: extracted/StoneAgeMobile
